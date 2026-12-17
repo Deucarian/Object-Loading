@@ -19,7 +19,7 @@ namespace Deucarian.ObjectLoading.Diagnostics
 
         public string DisplayName
         {
-            get { return "Deucarian Object Loading"; }
+            get { return "KernKit Object Loading"; }
         }
 
         public void Collect(DiagnosticReportBuilder builder)
