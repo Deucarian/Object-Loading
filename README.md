@@ -1,4 +1,4 @@
-# Deucarian Object Loading
+# KernKit Object Loading
 
 ## Typed definition workflow
 
@@ -98,7 +98,7 @@ Requires Unity 2021.3 or newer.
 
 This package uses `com.deucarian.logging`.
 
-Object Loading uses stable package categories: `ObjectLoading`, `ObjectLoading.Downloader`, `ObjectLoading.Loader`, `ObjectLoading.Instantiation`, and `ObjectLoading.Diagnostics`. Configure Deucarian Logging filters by category and level to isolate download, load, instantiation, or object metadata output.
+Object Loading uses stable package categories: `ObjectLoading`, `ObjectLoading.Downloader`, `ObjectLoading.Loader`, `ObjectLoading.Instantiation`, and `ObjectLoading.Diagnostics`. Configure KernKit Logging filters by category and level to isolate download, load, instantiation, or object metadata output.
 
 ## 60-second quick start
 
@@ -284,7 +284,7 @@ IDisposable registration = ObjectLoadingDiagnostics.Register(pipeline);
 
 Keep and dispose the returned registration with the lifetime of the pipeline or loader that owns it. Re-registering the same source is idempotent and does not add duplicate providers.
 
-That provider appears as an Object Loading section inside the shared Deucarian Diagnostics runtime overlay and editor window. Object Loading does not open or auto-spawn those views.
+That provider appears as an Object Loading section inside the shared KernKit Diagnostics runtime overlay and editor window. Object Loading does not open or auto-spawn those views.
 
 ## Samples
 
@@ -316,7 +316,7 @@ git diff --check
 ## Architecture / Contributor Notes
 
 - [AGENTS.md](AGENTS.md) contains repository-specific ownership and Codex guidance.
-- Deucarian architecture rules live in [Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
+- KernKits architecture rules live in [Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
 - Capability ownership is tracked in [CAPABILITY_OWNERSHIP.md](https://github.com/Deucarian/Package-Registry/blob/develop/CAPABILITY_OWNERSHIP.md).
 
 ## License
@@ -325,6 +325,6 @@ See [LICENSE.md](LICENSE.md).
 
 ## Troubleshooting
 
-- Package does not resolve: confirm the stable or development Git URL matches the Package Registry entry and that required Deucarian dependencies are installed.
+- Package does not resolve: confirm the stable or development Git URL matches the Package Registry entry and that required KernKit dependencies are installed.
 - Unity compile errors after install: let Package Manager finish resolving dependencies, then check asmdef references against `package.json` dependencies.
 - Behavior appears to belong in another package: consult `AGENTS.md` and the Package Registry governance docs before moving or duplicating code.
